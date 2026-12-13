@@ -202,4 +202,4 @@ If you use the CDN script in the HTML (the default), no build is needed at all. 
 - Instructor portraits and any other photos you have not added yet show labelled placeholders. See `assets/images/README.md`.
 #   d h a l p a d r i v i n g  
  #   d h a l p a d r i v i n g  
- 
+ # dhalpadriving
