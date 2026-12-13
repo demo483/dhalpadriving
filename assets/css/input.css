@@ -1,0 +1,16 @@
+/*
+ * input.css - Tailwind CSS source file for PRODUCTION builds.
+ *
+ * Build the optimised stylesheet with:
+ *   npm run build:css
+ * This scans the HTML and JavaScript files listed below for class names and
+ * writes assets/css/tailwind.css (minified). Pages then load tailwind.css
+ * instead of the development CDN script (see README.md).
+ *
+ * Keep custom brand styles in assets/css/style.css, which is loaded on every page.
+ */
+@import "tailwindcss";
+
+/* Tell Tailwind where to look for class names. */
+@source "../../*.html";
+@source "../js/*.js";
